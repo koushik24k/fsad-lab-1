@@ -1,2 +1,6 @@
 this is lab 1
+<<<<<<< HEAD
 Feature notes v2
+=======
+Bug fix applied
+>>>>>>> bug-fix
